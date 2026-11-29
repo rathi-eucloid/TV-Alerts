@@ -21,14 +21,14 @@
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.4,
-    "reviewCount": 1038,
+    "reviewCount": 1039,
     "fulfillment": [
       {
         "method": "Parcel",
         "available": true,
         "quantity": 3,
         "onHandQuantity": 3,
-        "leadTimeDays": 14,
+        "leadTimeDays": 13,
         "storeNumber": "149"
       },
       {
@@ -325,7 +325,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 1,
-    "scrapedAt": "2026-11-29T03:13:21.974Z",
+    "scrapedAt": "2026-11-29T18:52:45.208Z",
     "weight": 22,
     "dimensions": {
       "depth": {
@@ -427,7 +427,7 @@
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.7,
-    "reviewCount": 1455,
+    "reviewCount": 1457,
     "fulfillment": [
       {
         "method": "Parcel",
@@ -722,7 +722,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 2,
-    "scrapedAt": "2026-11-29T03:13:21.470Z",
+    "scrapedAt": "2026-11-29T18:52:44.827Z",
     "weight": 65.9,
     "dimensions": {
       "depth": {
@@ -824,7 +824,7 @@
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.7,
-    "reviewCount": 1455,
+    "reviewCount": 1457,
     "fulfillment": [
       {
         "method": "Parcel",
@@ -1119,7 +1119,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 3,
-    "scrapedAt": "2026-11-29T03:13:21.721Z",
+    "scrapedAt": "2026-11-29T18:52:44.978Z",
     "weight": 103.2,
     "dimensions": {
       "depth": {
@@ -1221,7 +1221,7 @@
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.6,
-    "reviewCount": 4158,
+    "reviewCount": 4161,
     "fulfillment": [
       {
         "method": "Parcel",
@@ -1491,7 +1491,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 4,
-    "scrapedAt": "2026-11-29T03:13:22.141Z",
+    "scrapedAt": "2026-11-29T18:52:45.422Z",
     "weight": null,
     "dimensions": null,
     "lowesExclusive": false,
@@ -1514,7 +1514,9 @@
     "promotionEndsAt": "2026-11-29T23:59:59.000Z",
     "priceScope": "SOS",
     "isDealOfTheDay": false,
-    "promotions": [],
+    "promotions": [
+      "Free Delivery"
+    ],
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.5,
@@ -1522,11 +1524,11 @@
     "fulfillment": [
       {
         "method": "Parcel",
-        "available": false,
-        "quantity": 0,
-        "onHandQuantity": 0,
-        "leadTimeDays": 0,
-        "storeNumber": null
+        "available": true,
+        "quantity": 7,
+        "onHandQuantity": 7,
+        "leadTimeDays": 5,
+        "storeNumber": "149"
       },
       {
         "method": "Pickup",
@@ -1553,7 +1555,7 @@
         "storeNumber": null
       }
     ],
-    "availableForShipping": false,
+    "availableForShipping": true,
     "availableForPickup": false,
     "availableForDelivery": false,
     "pickupStoreNumber": null,
@@ -1816,7 +1818,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 5,
-    "scrapedAt": "2026-11-29T03:13:22.421Z",
+    "scrapedAt": "2026-11-29T18:52:45.625Z",
     "weight": 77.4,
     "dimensions": {
       "depth": {
