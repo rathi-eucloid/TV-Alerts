@@ -6,13 +6,13 @@
     "brand": "Samsung",
     "title": "M70H 43-in 2160p (4K) Smart LED Indoor Flat screen HDTV",
     "url": "https://www.lowes.com/pd/Samsung-M70H-43-in-2160p-4K-Smart-LED-Indoor-use-only-Flat-screen-HDTV/5021390329",
-    "price": 249.99,
+    "price": 279.99,
     "priceMax": null,
     "priceIsRange": false,
     "listPrice": 349.99,
-    "savingsAmount": 100,
-    "savingsPercent": 28,
-    "promotionEndsAt": "2026-11-30T23:59:59.000Z",
+    "savingsAmount": 70,
+    "savingsPercent": 20,
+    "promotionEndsAt": "2026-12-06T23:59:59.000Z",
     "priceScope": "SOS",
     "isDealOfTheDay": false,
     "promotions": [
@@ -21,14 +21,14 @@
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.4,
-    "reviewCount": 1042,
+    "reviewCount": 1043,
     "fulfillment": [
       {
         "method": "Parcel",
         "available": true,
         "quantity": 3,
         "onHandQuantity": 3,
-        "leadTimeDays": 14,
+        "leadTimeDays": 15,
         "storeNumber": "149"
       },
       {
@@ -325,7 +325,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 1,
-    "scrapedAt": "2026-11-30T23:38:49.231Z",
+    "scrapedAt": "2026-12-02T08:15:41.796Z",
     "weight": 22,
     "dimensions": {
       "depth": {
@@ -420,14 +420,14 @@
     "listPrice": 2499.99,
     "savingsAmount": 1000,
     "savingsPercent": 40,
-    "promotionEndsAt": "2026-11-30T23:59:59.000Z",
+    "promotionEndsAt": "2026-12-06T23:59:59.000Z",
     "priceScope": "SOS",
     "isDealOfTheDay": false,
     "promotions": [],
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.7,
-    "reviewCount": 1457,
+    "reviewCount": 1459,
     "fulfillment": [
       {
         "method": "Parcel",
@@ -722,7 +722,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 2,
-    "scrapedAt": "2026-11-30T23:38:49.647Z",
+    "scrapedAt": "2026-12-02T08:15:41.272Z",
     "weight": 65.9,
     "dimensions": {
       "depth": {
@@ -824,7 +824,7 @@
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.7,
-    "reviewCount": 1457,
+    "reviewCount": 1459,
     "fulfillment": [
       {
         "method": "Parcel",
@@ -1119,7 +1119,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 3,
-    "scrapedAt": "2026-11-30T23:38:49.860Z",
+    "scrapedAt": "2026-12-02T08:15:41.585Z",
     "weight": 103.2,
     "dimensions": {
       "depth": {
@@ -1221,7 +1221,7 @@
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.6,
-    "reviewCount": 4162,
+    "reviewCount": 4167,
     "fulfillment": [
       {
         "method": "Parcel",
@@ -1491,7 +1491,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 4,
-    "scrapedAt": "2026-11-30T23:38:49.979Z",
+    "scrapedAt": "2026-12-02T08:15:42.053Z",
     "weight": null,
     "dimensions": null,
     "lowesExclusive": false,
@@ -1511,10 +1511,12 @@
     "listPrice": 1499.99,
     "savingsAmount": 600,
     "savingsPercent": 40,
-    "promotionEndsAt": "2026-11-30T23:59:59.000Z",
+    "promotionEndsAt": "2026-12-06T23:59:59.000Z",
     "priceScope": "SOS",
     "isDealOfTheDay": false,
-    "promotions": [],
+    "promotions": [
+      "Free Delivery"
+    ],
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.5,
@@ -1522,11 +1524,11 @@
     "fulfillment": [
       {
         "method": "Parcel",
-        "available": false,
-        "quantity": 0,
-        "onHandQuantity": 0,
-        "leadTimeDays": 0,
-        "storeNumber": null
+        "available": true,
+        "quantity": 5,
+        "onHandQuantity": 5,
+        "leadTimeDays": 7,
+        "storeNumber": "149"
       },
       {
         "method": "Pickup",
@@ -1553,7 +1555,7 @@
         "storeNumber": null
       }
     ],
-    "availableForShipping": false,
+    "availableForShipping": true,
     "availableForPickup": false,
     "availableForDelivery": false,
     "pickupStoreNumber": null,
@@ -1816,7 +1818,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 5,
-    "scrapedAt": "2026-11-30T23:38:50.130Z",
+    "scrapedAt": "2026-12-02T08:15:42.326Z",
     "weight": 77.4,
     "dimensions": {
       "depth": {
