@@ -21,14 +21,14 @@
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.4,
-    "reviewCount": 1043,
+    "reviewCount": 1048,
     "fulfillment": [
       {
         "method": "Parcel",
         "available": true,
         "quantity": 3,
         "onHandQuantity": 3,
-        "leadTimeDays": 15,
+        "leadTimeDays": 14,
         "storeNumber": "149"
       },
       {
@@ -325,7 +325,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 1,
-    "scrapedAt": "2026-12-02T08:15:41.796Z",
+    "scrapedAt": "2026-12-03T12:51:56.366Z",
     "weight": 22,
     "dimensions": {
       "depth": {
@@ -722,7 +722,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 2,
-    "scrapedAt": "2026-12-02T08:15:41.272Z",
+    "scrapedAt": "2026-12-03T12:51:56.561Z",
     "weight": 65.9,
     "dimensions": {
       "depth": {
@@ -1119,7 +1119,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 3,
-    "scrapedAt": "2026-12-02T08:15:41.585Z",
+    "scrapedAt": "2026-12-03T12:51:56.093Z",
     "weight": 103.2,
     "dimensions": {
       "depth": {
@@ -1221,7 +1221,7 @@
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.6,
-    "reviewCount": 4167,
+    "reviewCount": 4169,
     "fulfillment": [
       {
         "method": "Parcel",
@@ -1491,7 +1491,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 4,
-    "scrapedAt": "2026-12-02T08:15:42.053Z",
+    "scrapedAt": "2026-12-03T12:51:56.812Z",
     "weight": null,
     "dimensions": null,
     "lowesExclusive": false,
@@ -1525,8 +1525,8 @@
       {
         "method": "Parcel",
         "available": true,
-        "quantity": 5,
-        "onHandQuantity": 5,
+        "quantity": 4,
+        "onHandQuantity": 4,
         "leadTimeDays": 7,
         "storeNumber": "149"
       },
@@ -1818,7 +1818,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 5,
-    "scrapedAt": "2026-12-02T08:15:42.326Z",
+    "scrapedAt": "2026-12-03T12:51:57.124Z",
     "weight": 77.4,
     "dimensions": {
       "depth": {
