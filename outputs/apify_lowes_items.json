@@ -28,7 +28,7 @@
         "available": true,
         "quantity": 3,
         "onHandQuantity": 3,
-        "leadTimeDays": 13,
+        "leadTimeDays": 14,
         "storeNumber": "149"
       },
       {
@@ -325,7 +325,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 1,
-    "scrapedAt": "2026-12-04T11:14:47.023Z",
+    "scrapedAt": "2026-12-05T03:49:00.770Z",
     "weight": 22,
     "dimensions": {
       "depth": {
@@ -427,7 +427,7 @@
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.7,
-    "reviewCount": 1460,
+    "reviewCount": 1462,
     "fulfillment": [
       {
         "method": "Parcel",
@@ -722,7 +722,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 2,
-    "scrapedAt": "2026-12-04T11:14:46.827Z",
+    "scrapedAt": "2026-12-05T03:49:00.936Z",
     "weight": 65.9,
     "dimensions": {
       "depth": {
@@ -824,7 +824,7 @@
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.7,
-    "reviewCount": 1460,
+    "reviewCount": 1462,
     "fulfillment": [
       {
         "method": "Parcel",
@@ -1119,7 +1119,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 3,
-    "scrapedAt": "2026-12-04T11:14:46.570Z",
+    "scrapedAt": "2026-12-05T03:49:00.550Z",
     "weight": 103.2,
     "dimensions": {
       "depth": {
@@ -1491,7 +1491,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 4,
-    "scrapedAt": "2026-12-04T11:14:47.202Z",
+    "scrapedAt": "2026-12-05T03:49:01.088Z",
     "weight": null,
     "dimensions": null,
     "lowesExclusive": false,
@@ -1525,9 +1525,9 @@
       {
         "method": "Parcel",
         "available": true,
-        "quantity": 11,
-        "onHandQuantity": 11,
-        "leadTimeDays": 5,
+        "quantity": 10,
+        "onHandQuantity": 10,
+        "leadTimeDays": 6,
         "storeNumber": "149"
       },
       {
@@ -1818,7 +1818,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 5,
-    "scrapedAt": "2026-12-04T11:14:47.458Z",
+    "scrapedAt": "2026-12-05T03:49:01.275Z",
     "weight": 77.4,
     "dimensions": {
       "depth": {
