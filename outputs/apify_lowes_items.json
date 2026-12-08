@@ -12,7 +12,7 @@
     "listPrice": 349.99,
     "savingsAmount": 70,
     "savingsPercent": 20,
-    "promotionEndsAt": "2026-12-06T23:59:59.000Z",
+    "promotionEndsAt": "2026-12-13T23:59:59.000Z",
     "priceScope": "SOS",
     "isDealOfTheDay": false,
     "promotions": [
@@ -21,7 +21,7 @@
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.4,
-    "reviewCount": 1053,
+    "reviewCount": 1103,
     "fulfillment": [
       {
         "method": "Parcel",
@@ -325,7 +325,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 1,
-    "scrapedAt": "2026-12-07T03:47:47.108Z",
+    "scrapedAt": "2026-12-08T00:01:55.467Z",
     "weight": 22,
     "dimensions": {
       "depth": {
@@ -420,14 +420,14 @@
     "listPrice": 2499.99,
     "savingsAmount": 1000,
     "savingsPercent": 40,
-    "promotionEndsAt": "2026-12-06T23:59:59.000Z",
+    "promotionEndsAt": "2026-12-13T23:59:59.000Z",
     "priceScope": "SOS",
     "isDealOfTheDay": false,
     "promotions": [],
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.7,
-    "reviewCount": 1463,
+    "reviewCount": 1475,
     "fulfillment": [
       {
         "method": "Parcel",
@@ -722,7 +722,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 2,
-    "scrapedAt": "2026-12-07T03:47:47.712Z",
+    "scrapedAt": "2026-12-08T00:01:55.297Z",
     "weight": 65.9,
     "dimensions": {
       "depth": {
@@ -824,7 +824,7 @@
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.7,
-    "reviewCount": 1463,
+    "reviewCount": 1475,
     "fulfillment": [
       {
         "method": "Parcel",
@@ -1119,7 +1119,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 3,
-    "scrapedAt": "2026-12-07T03:47:47.550Z",
+    "scrapedAt": "2026-12-08T00:01:58.452Z",
     "weight": 103.2,
     "dimensions": {
       "depth": {
@@ -1221,7 +1221,7 @@
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.6,
-    "reviewCount": 4173,
+    "reviewCount": 4190,
     "fulfillment": [
       {
         "method": "Parcel",
@@ -1491,7 +1491,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 4,
-    "scrapedAt": "2026-12-07T03:47:47.875Z",
+    "scrapedAt": "2026-12-08T00:01:55.684Z",
     "weight": null,
     "dimensions": null,
     "lowesExclusive": false,
@@ -1505,13 +1505,13 @@
     "brand": "Samsung",
     "title": "The Frame - LS03FA 65-in 2160p (4K) Smart QLED Indoor Flat screen HDTV",
     "url": "https://www.lowes.com/pd/Samsung-Samsung-65in-Class-The-Frame-LS03FA-QLED-4K-Art-Mode-Vision-AI-Smart-TV-2025/5016711233",
-    "price": 899.99,
+    "price": 1099.99,
     "priceMax": null,
     "priceIsRange": false,
     "listPrice": 1499.99,
-    "savingsAmount": 600,
-    "savingsPercent": 40,
-    "promotionEndsAt": "2026-12-06T23:59:59.000Z",
+    "savingsAmount": 400,
+    "savingsPercent": 26,
+    "promotionEndsAt": "2026-12-13T23:59:59.000Z",
     "priceScope": "SOS",
     "isDealOfTheDay": false,
     "promotions": [
@@ -1520,14 +1520,14 @@
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.5,
-    "reviewCount": 526,
+    "reviewCount": 532,
     "fulfillment": [
       {
         "method": "Parcel",
         "available": true,
-        "quantity": 8,
-        "onHandQuantity": 8,
-        "leadTimeDays": 6,
+        "quantity": 6,
+        "onHandQuantity": 6,
+        "leadTimeDays": 11,
         "storeNumber": "149"
       },
       {
@@ -1818,7 +1818,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 5,
-    "scrapedAt": "2026-12-07T03:47:48.123Z",
+    "scrapedAt": "2026-12-08T00:01:55.856Z",
     "weight": 77.4,
     "dimensions": {
       "depth": {
