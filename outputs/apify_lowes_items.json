@@ -21,14 +21,14 @@
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.4,
-    "reviewCount": 1103,
+    "reviewCount": 1115,
     "fulfillment": [
       {
         "method": "Parcel",
         "available": true,
         "quantity": 3,
         "onHandQuantity": 3,
-        "leadTimeDays": 16,
+        "leadTimeDays": 15,
         "storeNumber": "149"
       },
       {
@@ -325,7 +325,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 1,
-    "scrapedAt": "2026-12-08T22:04:40.722Z",
+    "scrapedAt": "2026-12-09T07:03:23.190Z",
     "weight": 22,
     "dimensions": {
       "depth": {
@@ -722,7 +722,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 2,
-    "scrapedAt": "2026-12-08T22:04:41.110Z",
+    "scrapedAt": "2026-12-09T07:03:23.693Z",
     "weight": 65.9,
     "dimensions": {
       "depth": {
@@ -1119,7 +1119,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 3,
-    "scrapedAt": "2026-12-08T22:04:41.337Z",
+    "scrapedAt": "2026-12-09T07:03:23.393Z",
     "weight": 103.2,
     "dimensions": {
       "depth": {
@@ -1221,7 +1221,7 @@
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.6,
-    "reviewCount": 4190,
+    "reviewCount": 4195,
     "fulfillment": [
       {
         "method": "Parcel",
@@ -1491,7 +1491,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 4,
-    "scrapedAt": "2026-12-08T22:04:41.585Z",
+    "scrapedAt": "2026-12-09T07:03:23.923Z",
     "weight": null,
     "dimensions": null,
     "lowesExclusive": false,
@@ -1520,14 +1520,14 @@
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.5,
-    "reviewCount": 532,
+    "reviewCount": 534,
     "fulfillment": [
       {
         "method": "Parcel",
         "available": true,
         "quantity": 13,
         "onHandQuantity": 13,
-        "leadTimeDays": 8,
+        "leadTimeDays": 7,
         "storeNumber": "149"
       },
       {
@@ -1818,7 +1818,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 5,
-    "scrapedAt": "2026-12-08T22:04:41.788Z",
+    "scrapedAt": "2026-12-09T07:03:24.129Z",
     "weight": 77.4,
     "dimensions": {
       "depth": {
