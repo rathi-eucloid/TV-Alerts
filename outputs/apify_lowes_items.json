@@ -21,7 +21,7 @@
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.4,
-    "reviewCount": 1115,
+    "reviewCount": 1144,
     "fulfillment": [
       {
         "method": "Parcel",
@@ -325,7 +325,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 1,
-    "scrapedAt": "2026-12-09T07:03:23.190Z",
+    "scrapedAt": "2026-12-10T01:05:57.689Z",
     "weight": 22,
     "dimensions": {
       "depth": {
@@ -427,7 +427,7 @@
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.7,
-    "reviewCount": 1475,
+    "reviewCount": 1479,
     "fulfillment": [
       {
         "method": "Parcel",
@@ -722,7 +722,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 2,
-    "scrapedAt": "2026-12-09T07:03:23.693Z",
+    "scrapedAt": "2026-12-10T01:05:57.436Z",
     "weight": 65.9,
     "dimensions": {
       "depth": {
@@ -824,7 +824,7 @@
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.7,
-    "reviewCount": 1475,
+    "reviewCount": 1479,
     "fulfillment": [
       {
         "method": "Parcel",
@@ -1119,7 +1119,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 3,
-    "scrapedAt": "2026-12-09T07:03:23.393Z",
+    "scrapedAt": "2026-12-10T01:05:57.870Z",
     "weight": 103.2,
     "dimensions": {
       "depth": {
@@ -1221,7 +1221,7 @@
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.6,
-    "reviewCount": 4195,
+    "reviewCount": 4204,
     "fulfillment": [
       {
         "method": "Parcel",
@@ -1491,7 +1491,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 4,
-    "scrapedAt": "2026-12-09T07:03:23.923Z",
+    "scrapedAt": "2026-12-10T01:05:58.139Z",
     "weight": null,
     "dimensions": null,
     "lowesExclusive": false,
@@ -1520,13 +1520,13 @@
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.5,
-    "reviewCount": 534,
+    "reviewCount": 539,
     "fulfillment": [
       {
         "method": "Parcel",
         "available": true,
-        "quantity": 13,
-        "onHandQuantity": 13,
+        "quantity": 12,
+        "onHandQuantity": 12,
         "leadTimeDays": 7,
         "storeNumber": "149"
       },
@@ -1818,7 +1818,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 5,
-    "scrapedAt": "2026-12-09T07:03:24.129Z",
+    "scrapedAt": "2026-12-10T01:05:58.325Z",
     "weight": 77.4,
     "dimensions": {
       "depth": {
