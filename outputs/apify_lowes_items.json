@@ -21,7 +21,7 @@
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.4,
-    "reviewCount": 1188,
+    "reviewCount": 1196,
     "fulfillment": [
       {
         "method": "Parcel",
@@ -325,7 +325,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 1,
-    "scrapedAt": "2026-12-12T03:48:34.924Z",
+    "scrapedAt": "2026-12-13T02:21:33.298Z",
     "weight": 22,
     "dimensions": {
       "depth": {
@@ -427,7 +427,7 @@
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.7,
-    "reviewCount": 1482,
+    "reviewCount": 1484,
     "fulfillment": [
       {
         "method": "Parcel",
@@ -722,7 +722,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 2,
-    "scrapedAt": "2026-12-12T03:48:35.402Z",
+    "scrapedAt": "2026-12-13T02:21:33.598Z",
     "weight": 65.9,
     "dimensions": {
       "depth": {
@@ -824,7 +824,7 @@
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.7,
-    "reviewCount": 1482,
+    "reviewCount": 1484,
     "fulfillment": [
       {
         "method": "Parcel",
@@ -1119,7 +1119,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 3,
-    "scrapedAt": "2026-12-12T03:48:35.641Z",
+    "scrapedAt": "2026-12-13T02:21:33.445Z",
     "weight": 103.2,
     "dimensions": {
       "depth": {
@@ -1221,7 +1221,7 @@
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.6,
-    "reviewCount": 4216,
+    "reviewCount": 4220,
     "fulfillment": [
       {
         "method": "Parcel",
@@ -1491,7 +1491,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 4,
-    "scrapedAt": "2026-12-12T03:48:35.944Z",
+    "scrapedAt": "2026-12-13T02:21:33.731Z",
     "weight": null,
     "dimensions": null,
     "lowesExclusive": false,
@@ -1525,8 +1525,8 @@
       {
         "method": "Parcel",
         "available": true,
-        "quantity": 12,
-        "onHandQuantity": 12,
+        "quantity": 10,
+        "onHandQuantity": 10,
         "leadTimeDays": 6,
         "storeNumber": "149"
       },
@@ -1818,7 +1818,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 5,
-    "scrapedAt": "2026-12-12T03:48:36.354Z",
+    "scrapedAt": "2026-12-13T02:21:33.890Z",
     "weight": 77.4,
     "dimensions": {
       "depth": {
