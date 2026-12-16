@@ -16,10 +16,16 @@
     "unit_price": "",
     "subscribe_save_price": "",
     "coupon": "",
-    "rating_stars": "",
+    "rating_stars": "4.8",
     "rating_count": "39",
-    "rating_distribution": {},
-    "best_sellers_rank": "#151,240 in Electronics #71 in OLED TVs",
+    "rating_distribution": {
+      "5star": "89%",
+      "4star": "7%",
+      "3star": "0%",
+      "2star": "0%",
+      "1star": "4%"
+    },
+    "best_sellers_rank": "#166,939 in Electronics #76 in OLED TVs",
     "recent_purchases": "",
     "badge": "",
     "deal_badge": "",
@@ -152,7 +158,7 @@
       }
     ],
     "top_reviews": [],
-    "scrape_time": "2026-12-15 15:53"
+    "scrape_time": "2026-12-16 12:50"
   },
   "https://www.amazon.com/dp/B0H2FFWYDG?lv=shuf&channelId=500&plpRedirect=mhFallback": {
     "search_source": "https://www.amazon.com/dp/B0H2FFWYDG?lv=shuf&channelId=500&plpRedirect=mhFallback",
@@ -171,10 +177,16 @@
     "unit_price": "",
     "subscribe_save_price": "",
     "coupon": "",
-    "rating_stars": "",
+    "rating_stars": "5",
     "rating_count": "3",
-    "rating_distribution": {},
-    "best_sellers_rank": "#280,466 in Electronics #332 in QLED TVs",
+    "rating_distribution": {
+      "5star": "100%",
+      "4star": "0%",
+      "3star": "0%",
+      "2star": "0%",
+      "1star": "0%"
+    },
+    "best_sellers_rank": "#286,207 in Electronics #332 in QLED TVs",
     "recent_purchases": "",
     "badge": "",
     "deal_badge": "",
@@ -303,6 +315,6 @@
     "customer_review_summary": "",
     "customer_review_aspects": [],
     "top_reviews": [],
-    "scrape_time": "2026-12-15 15:53"
+    "scrape_time": "2026-12-16 12:51"
   }
 }
