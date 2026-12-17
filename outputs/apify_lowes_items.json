@@ -21,14 +21,14 @@
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.4,
-    "reviewCount": 1200,
+    "reviewCount": 1204,
     "fulfillment": [
       {
         "method": "Parcel",
         "available": true,
         "quantity": 3,
         "onHandQuantity": 3,
-        "leadTimeDays": 15,
+        "leadTimeDays": 14,
         "storeNumber": "149"
       },
       {
@@ -325,7 +325,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 1,
-    "scrapedAt": "2026-12-17T02:46:23.859Z",
+    "scrapedAt": "2026-12-17T16:52:57.395Z",
     "weight": 22,
     "dimensions": {
       "depth": {
@@ -427,7 +427,7 @@
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.7,
-    "reviewCount": 1485,
+    "reviewCount": 1486,
     "fulfillment": [
       {
         "method": "Parcel",
@@ -722,7 +722,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 2,
-    "scrapedAt": "2026-12-17T02:46:23.412Z",
+    "scrapedAt": "2026-12-17T16:52:57.222Z",
     "weight": 65.9,
     "dimensions": {
       "depth": {
@@ -824,7 +824,7 @@
     "freeShipping": null,
     "availabilityMessage": null,
     "rating": 4.7,
-    "reviewCount": 1485,
+    "reviewCount": 1486,
     "fulfillment": [
       {
         "method": "Parcel",
@@ -1119,7 +1119,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 3,
-    "scrapedAt": "2026-12-17T02:46:23.599Z",
+    "scrapedAt": "2026-12-17T16:52:57.655Z",
     "weight": 103.2,
     "dimensions": {
       "depth": {
@@ -1491,7 +1491,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 4,
-    "scrapedAt": "2026-12-17T02:46:24.108Z",
+    "scrapedAt": "2026-12-17T16:52:57.863Z",
     "weight": null,
     "dimensions": null,
     "lowesExclusive": false,
@@ -1525,8 +1525,8 @@
       {
         "method": "Parcel",
         "available": true,
-        "quantity": 8,
-        "onHandQuantity": 8,
+        "quantity": 7,
+        "onHandQuantity": 7,
         "leadTimeDays": 7,
         "storeNumber": "149"
       },
@@ -1818,7 +1818,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 5,
-    "scrapedAt": "2026-12-17T02:46:24.334Z",
+    "scrapedAt": "2026-12-17T16:52:58.022Z",
     "weight": 77.4,
     "dimensions": {
       "depth": {
