@@ -16,10 +16,16 @@
     "unit_price": "",
     "subscribe_save_price": "",
     "coupon": "",
-    "rating_stars": "",
+    "rating_stars": "4.8",
     "rating_count": "40",
-    "rating_distribution": {},
-    "best_sellers_rank": "#163,310 in Electronics #75 in OLED TVs",
+    "rating_distribution": {
+      "5star": "89%",
+      "4star": "7%",
+      "3star": "0%",
+      "2star": "0%",
+      "1star": "4%"
+    },
+    "best_sellers_rank": "#148,635 in Electronics #73 in OLED TVs",
     "recent_purchases": "",
     "badge": "",
     "deal_badge": "",
@@ -120,10 +126,7 @@
       "Operating System": "One UI Tizen",
       "Control Method": "App, Remote, Voice",
       "Controller Type": "Remote Control",
-      "Software Update Supported to Date": "unknown",
-      "Special Feature": "NQ4 AI Gen3 Processor, AI Motion Enhancer Pro, 120Hz (Up to 144Hz) Refresh Rate, OLED HDR+, Auto HDR Remastering, Ultra Viewing Angle, Real Depth Enhancer, Motion Xcelerator 144Hz, Film Mode, 4K AI Upscaling Pro, Color Booster Pro, Dolby Atmos, OTS Lite, Q-Symphony Pro, Bluetooth Audio, 360 Audio, Tizen Smart TV, Samsung Health, VESA 400mm x 300mm, Wi-Fi 5, HDMI 4, 2 x USB-A, Eco Sensor, Auto Power Saving/Off, BT SolarCell Remote See more",
-      "Product Dimensions": "14.1\"D x 67.7\"W x 41.7\"H",
-      "Supported Internet Services": "Netflix, Prime Video, Disney+, Hulu, Apple TV, YouTube, HBO Max, Peacock, Sling, and More"
+      "Software Update Supported to Date": "unknown"
     },
     "model_number": "BNDL_QN77S90FA-WRTY2-AMBER-SC",
     "manufacturer": "Samsung",
@@ -152,7 +155,7 @@
       }
     ],
     "top_reviews": [],
-    "scrape_time": "2026-12-22 11:28"
+    "scrape_time": "2026-12-23 01:39"
   },
   "https://www.amazon.com/dp/B0H2FFWYDG?lv=shuf&channelId=500&plpRedirect=mhFallback": {
     "search_source": "https://www.amazon.com/dp/B0H2FFWYDG?lv=shuf&channelId=500&plpRedirect=mhFallback",
@@ -171,10 +174,16 @@
     "unit_price": "",
     "subscribe_save_price": "",
     "coupon": "",
-    "rating_stars": "",
+    "rating_stars": "5",
     "rating_count": "3",
-    "rating_distribution": {},
-    "best_sellers_rank": "#284,383 in Electronics #332 in QLED TVs",
+    "rating_distribution": {
+      "5star": "100%",
+      "4star": "0%",
+      "3star": "0%",
+      "2star": "0%",
+      "1star": "0%"
+    },
+    "best_sellers_rank": "#278,992 in Electronics #327 in QLED TVs",
     "recent_purchases": "",
     "badge": "",
     "deal_badge": "",
@@ -280,9 +289,6 @@
       "Content Sharing Direction": "Mobile to TV",
       "Mounting Type": "Wall Mount",
       "VESA Mount Standard": "200 x 200 mm",
-      "Special Feature": "Browser, Built-In Speaker, Flat, Game Mode, Wide Viewing Angle",
-      "Included Components": "Power Cable, Remote Control, Remote Control Battery, Stand, User Manual",
-      "Product Dimensions": "7.5\"D x 38.1\"W x 25\"H",
       "Total USB 3.0 Ports": "1"
     },
     "model_number": "BNDL_QN43Q7FAA-HWLS60D",
@@ -303,6 +309,6 @@
     "customer_review_summary": "",
     "customer_review_aspects": [],
     "top_reviews": [],
-    "scrape_time": "2026-12-22 11:28"
+    "scrape_time": "2026-12-23 01:39"
   }
 }
