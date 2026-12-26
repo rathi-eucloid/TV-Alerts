@@ -25,7 +25,7 @@
       "2star": "0%",
       "1star": "4%"
     },
-    "best_sellers_rank": "#151,159 in Electronics #65 in OLED TVs",
+    "best_sellers_rank": "#136,975 in Electronics #64 in OLED TVs",
     "recent_purchases": "",
     "badge": "",
     "deal_badge": "",
@@ -70,6 +70,16 @@
         "thumbnail": "https://m.media-amazon.com/images/I/61h5KkZZc6L.jpg",
         "creator": "Lover of Christ",
         "creator_store_url": "https://www.amazon.com/shop/walkingwithchrist4",
+        "creator_type": "Influencer"
+      },
+      {
+        "title": "Samsung QN65S90DAFXZA 65 Inch 4K OLED Smart TV with Dolby",
+        "duration_seconds": 39,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/98dd9329-0d12-4e53-b500-5d836f055862/default.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/0f3010ede8fd40c3bf15445615de66a2",
+        "thumbnail": "https://m.media-amazon.com/images/I/41+4VBPY4kL.jpg",
+        "creator": "Palefoodie",
+        "creator_store_url": "https://www.amazon.com/shop/palefoodie",
         "creator_type": "Influencer"
       }
     ],
@@ -158,7 +168,7 @@
       }
     ],
     "top_reviews": [],
-    "scrape_time": "2026-12-26 10:32"
+    "scrape_time": "2026-12-27 00:36"
   },
   "https://www.amazon.com/dp/B0H2FFWYDG?lv=shuf&channelId=500&plpRedirect=mhFallback": {
     "search_source": "https://www.amazon.com/dp/B0H2FFWYDG?lv=shuf&channelId=500&plpRedirect=mhFallback",
@@ -186,7 +196,7 @@
       "2star": "0%",
       "1star": "0%"
     },
-    "best_sellers_rank": "#277,593 in Electronics #321 in QLED TVs",
+    "best_sellers_rank": "#271,822 in Electronics #314 in QLED TVs",
     "recent_purchases": "",
     "badge": "",
     "deal_badge": "",
@@ -315,6 +325,6 @@
     "customer_review_summary": "",
     "customer_review_aspects": [],
     "top_reviews": [],
-    "scrape_time": "2026-12-26 10:32"
+    "scrape_time": "2026-12-27 00:37"
   }
 }
