@@ -25,7 +25,7 @@
       "2star": "0%",
       "1star": "4%"
     },
-    "best_sellers_rank": "#136,975 in Electronics #64 in OLED TVs",
+    "best_sellers_rank": "#148,774 in Electronics #67 in OLED TVs",
     "recent_purchases": "",
     "badge": "",
     "deal_badge": "",
@@ -63,16 +63,6 @@
         "creator_type": "Seller"
       },
       {
-        "title": "The BREATHTAKING TV THAT EVERYONE SHOULD HAVE!!",
-        "duration_seconds": 61,
-        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/9d68d7aa-90a3-4981-9b9f-26df10bce5bb/default.vertical.jobtemplate.hls.m3u8",
-        "video_page_url": "https://www.amazon.com/vdp/0702b0a331034e7992677e24710346ca",
-        "thumbnail": "https://m.media-amazon.com/images/I/61h5KkZZc6L.jpg",
-        "creator": "Lover of Christ",
-        "creator_store_url": "https://www.amazon.com/shop/walkingwithchrist4",
-        "creator_type": "Influencer"
-      },
-      {
         "title": "Samsung QN65S90DAFXZA 65 Inch 4K OLED Smart TV with Dolby",
         "duration_seconds": 39,
         "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/98dd9329-0d12-4e53-b500-5d836f055862/default.jobtemplate.hls.m3u8",
@@ -80,6 +70,16 @@
         "thumbnail": "https://m.media-amazon.com/images/I/41+4VBPY4kL.jpg",
         "creator": "Palefoodie",
         "creator_store_url": "https://www.amazon.com/shop/palefoodie",
+        "creator_type": "Influencer"
+      },
+      {
+        "title": "The BREATHTAKING TV THAT EVERYONE SHOULD HAVE!!",
+        "duration_seconds": 61,
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/9d68d7aa-90a3-4981-9b9f-26df10bce5bb/default.vertical.jobtemplate.hls.m3u8",
+        "video_page_url": "https://www.amazon.com/vdp/0702b0a331034e7992677e24710346ca",
+        "thumbnail": "https://m.media-amazon.com/images/I/61h5KkZZc6L.jpg",
+        "creator": "Lover of Christ",
+        "creator_store_url": "https://www.amazon.com/shop/walkingwithchrist4",
         "creator_type": "Influencer"
       }
     ],
@@ -168,7 +168,7 @@
       }
     ],
     "top_reviews": [],
-    "scrape_time": "2026-12-27 00:36"
+    "scrape_time": "2026-12-27 09:48"
   },
   "https://www.amazon.com/dp/B0H2FFWYDG?lv=shuf&channelId=500&plpRedirect=mhFallback": {
     "search_source": "https://www.amazon.com/dp/B0H2FFWYDG?lv=shuf&channelId=500&plpRedirect=mhFallback",
@@ -196,7 +196,7 @@
       "2star": "0%",
       "1star": "0%"
     },
-    "best_sellers_rank": "#271,822 in Electronics #314 in QLED TVs",
+    "best_sellers_rank": "#275,756 in Electronics #317 in QLED TVs",
     "recent_purchases": "",
     "badge": "",
     "deal_badge": "",
@@ -325,6 +325,6 @@
     "customer_review_summary": "",
     "customer_review_aspects": [],
     "top_reviews": [],
-    "scrape_time": "2026-12-27 00:37"
+    "scrape_time": "2026-12-27 09:48"
   }
 }
