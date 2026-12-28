@@ -25,7 +25,7 @@
       "2star": "0%",
       "1star": "4%"
     },
-    "best_sellers_rank": "#148,772 in Electronics #66 in OLED TVs",
+    "best_sellers_rank": "#137,538 in Electronics #61 in OLED TVs",
     "recent_purchases": "",
     "badge": "",
     "deal_badge": "",
@@ -126,10 +126,7 @@
       "Operating System": "One UI Tizen",
       "Control Method": "App, Remote, Voice",
       "Controller Type": "Remote Control",
-      "Software Update Supported to Date": "unknown",
-      "Special Feature": "NQ4 AI Gen3 Processor, AI Motion Enhancer Pro, 120Hz (Up to 144Hz) Refresh Rate, OLED HDR+, Auto HDR Remastering, Ultra Viewing Angle, Real Depth Enhancer, Motion Xcelerator 144Hz, Film Mode, 4K AI Upscaling Pro, Color Booster Pro, Dolby Atmos, OTS Lite, Q-Symphony Pro, Bluetooth Audio, 360 Audio, Tizen Smart TV, Samsung Health, VESA 400mm x 300mm, Wi-Fi 5, HDMI 4, 2 x USB-A, Eco Sensor, Auto Power Saving/Off, BT SolarCell Remote See more",
-      "Product Dimensions": "14.1\"D x 67.7\"W x 41.7\"H",
-      "Supported Internet Services": "Netflix, Prime Video, Disney+, Hulu, Apple TV, YouTube, HBO Max, Peacock, Sling, and More"
+      "Software Update Supported to Date": "unknown"
     },
     "model_number": "BNDL_QN77S90FA-WRTY2-AMBER-SC",
     "manufacturer": "Samsung",
@@ -158,7 +155,7 @@
       }
     ],
     "top_reviews": [],
-    "scrape_time": "2026-12-28 10:18"
+    "scrape_time": "2026-12-29 05:01"
   },
   "https://www.amazon.com/dp/B0H2FFWYDG?lv=shuf&channelId=500&plpRedirect=mhFallback": {
     "search_source": "https://www.amazon.com/dp/B0H2FFWYDG?lv=shuf&channelId=500&plpRedirect=mhFallback",
@@ -186,7 +183,7 @@
       "2star": "0%",
       "1star": "0%"
     },
-    "best_sellers_rank": "#274,814 in Electronics #319 in QLED TVs",
+    "best_sellers_rank": "#269,611 in Electronics #314 in QLED TVs",
     "recent_purchases": "",
     "badge": "",
     "deal_badge": "",
@@ -292,9 +289,6 @@
       "Content Sharing Direction": "Mobile to TV",
       "Mounting Type": "Wall Mount",
       "VESA Mount Standard": "200 x 200 mm",
-      "Special Feature": "Browser, Built-In Speaker, Flat, Game Mode, Wide Viewing Angle",
-      "Included Components": "Power Cable, Remote Control, Remote Control Battery, Stand, User Manual",
-      "Product Dimensions": "7.5\"D x 38.1\"W x 25\"H",
       "Total USB 3.0 Ports": "1"
     },
     "model_number": "BNDL_QN43Q7FAA-HWLS60D",
@@ -315,6 +309,6 @@
     "customer_review_summary": "",
     "customer_review_aspects": [],
     "top_reviews": [],
-    "scrape_time": "2026-12-28 10:18"
+    "scrape_time": "2026-12-29 05:01"
   }
 }
