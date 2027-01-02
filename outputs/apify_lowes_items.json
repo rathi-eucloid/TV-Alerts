@@ -28,7 +28,7 @@
         "available": true,
         "quantity": 3,
         "onHandQuantity": 3,
-        "leadTimeDays": 13,
+        "leadTimeDays": 14,
         "storeNumber": "149"
       },
       {
@@ -325,7 +325,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 1,
-    "scrapedAt": "2027-01-01T18:32:47.290Z",
+    "scrapedAt": "2027-01-02T02:57:21.980Z",
     "weight": 22,
     "dimensions": {
       "depth": {
@@ -722,7 +722,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 2,
-    "scrapedAt": "2027-01-01T18:32:46.971Z",
+    "scrapedAt": "2027-01-02T02:57:22.374Z",
     "weight": 65.9,
     "dimensions": {
       "depth": {
@@ -1119,7 +1119,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 3,
-    "scrapedAt": "2027-01-01T18:32:47.491Z",
+    "scrapedAt": "2027-01-02T02:57:21.689Z",
     "weight": 103.2,
     "dimensions": {
       "depth": {
@@ -1491,7 +1491,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 4,
-    "scrapedAt": "2027-01-01T18:32:47.700Z",
+    "scrapedAt": "2027-01-02T02:57:22.580Z",
     "weight": null,
     "dimensions": null,
     "lowesExclusive": false,
@@ -1816,7 +1816,7 @@
     "searchQuery": null,
     "sourceUrl": null,
     "position": 5,
-    "scrapedAt": "2027-01-01T18:32:47.974Z",
+    "scrapedAt": "2027-01-02T02:57:22.792Z",
     "weight": 77.4,
     "dimensions": {
       "depth": {
